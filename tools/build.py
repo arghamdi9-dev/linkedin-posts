@@ -100,8 +100,13 @@ h1 em {{ font-style:normal; color:var(--olive); }}
 .avatar {{ width:86px; height:86px; border-radius:50%; object-fit:cover; border:3px solid var(--olive); }}
 .avatar.ph {{ background:var(--olive); display:flex; align-items:center; justify-content:center; }}
 .who .name {{ font-size:30px; font-weight:800; line-height:1.2; }}
-.who .name span {{ color:var(--muted); font-size:24px; font-weight:700; margin-right:10px; }}
+.who {{ white-space:nowrap; }}
+.who .en-name {{ color:var(--muted); font-size:22px; line-height:1.2; text-align:right; }}
 .who .role {{ font-size:23px; color:var(--olive); }}
+.social {{ margin-right:auto; display:flex; flex-direction:column; gap:10px; direction:ltr; }}
+.social div {{ display:flex; align-items:center; gap:10px; font-size:20px; white-space:nowrap; color:var(--navy); line-height:1; }}
+.social i {{ font-style:normal; width:34px; height:34px; border-radius:9px; background:var(--navy); color:#FFFCF5;
+  display:flex; align-items:center; justify-content:center; font-size:19px; font-weight:800; padding-top:3px; }}
 </style></head><body>
   <div class="kicker">{e(spec['kicker_ar'])}<span>|</span><bdi>{e(spec['kicker_en'])}</bdi></div>
   <h1>{e(spec['title_ar'])} <em>{e(spec.get('title_ar_em',''))}</em></h1>
@@ -115,8 +120,13 @@ h1 em {{ font-style:normal; color:var(--olive); }}
   <div class="footer" id="footer">
     {avatar}
     <div class="who">
-      <div class="name">عبدالرحمن الغامدي<span><bdi>Abdulrahman ALghamdi</bdi></span></div>
+      <div class="name">عبدالرحمن الغامدي</div>
+      <div class="en-name" dir="ltr">Abdulrahman ALghamdi</div>
       <div class="role">مدير العمليات &nbsp;|&nbsp; <bdi>Operations Manager</bdi></div>
+    </div>
+    <div class="social">
+      <div><i>in</i>in/abdulrahman-alghamdi-9b4031187</div>
+      <div><i>X</i>@ABDURAHMANALG10</div>
     </div>
   </div>
 </body></html>"""
