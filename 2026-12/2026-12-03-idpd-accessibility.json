@@ -1,0 +1,17 @@
+{
+  "layout": "occasion", "accent": "olive",
+  "kicker_ar": "يوم دولي", "kicker_en": "International Day",
+  "date_ar": "3 ديسمبر", "date_en": "3 December",
+  "hero_icon": "accessibility",
+  "title_ar": "اليوم الدولي", "title_ar_em": "للأشخاص ذوي الإعاقة",
+  "title_en": "International Day of Persons with Disabilities",
+  "message_ar": "المرفق الناجح يخدم الجميع دون استثناء. الوصول الشامل ليس إضافة، بل جزء من التشغيل اليومي.",
+  "message_en": "A good facility serves everyone. Accessibility is part of daily operations, not an add-on.",
+  "pillars": [
+    {"icon": "door-open", "ar": "مداخل ومنحدرات", "en": "Ramps & entrances"},
+    {"icon": "bath", "ar": "دورات مياه مهيأة", "en": "Accessible restrooms"},
+    {"icon": "signpost", "ar": "مواقف ولوحات إرشادية", "en": "Parking & wayfinding"}
+  ],
+  "banner_ar": "مرافق للجميع..", "banner_ar_em": "كل يوم",
+  "banner_en": "Accessible by design, every day."
+}

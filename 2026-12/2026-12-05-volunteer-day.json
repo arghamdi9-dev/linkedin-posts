@@ -1,0 +1,17 @@
+{
+  "layout": "occasion", "accent": "olive",
+  "kicker_ar": "يوم عالمي", "kicker_en": "International Day",
+  "date_ar": "5 ديسمبر", "date_en": "5 December",
+  "hero_icon": "hand-heart",
+  "title_ar": "اليوم العالمي", "title_ar_em": "للتطوع",
+  "title_en": "International Volunteer Day",
+  "message_ar": "خبرتك المهنية من أثمن ما تتطوع به. ساعات قليلة من خبرة التشغيل والصيانة قد تصنع فرقًا في حيّك.",
+  "message_en": "Your professional skills are a valuable gift. A few hours of ops know-how can change your community.",
+  "pillars": [
+    {"icon": "briefcase-business", "ar": "خبرتك", "en": "Your expertise"},
+    {"icon": "clock", "ar": "وقتك", "en": "Your time"},
+    {"icon": "sprout", "ar": "أثر يبقى", "en": "Lasting impact"}
+  ],
+  "banner_ar": "قدّم ما تتقنه..", "banner_ar_em": "لمجتمعك",
+  "banner_en": "Give what you're good at."
+}

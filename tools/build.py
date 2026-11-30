@@ -16,6 +16,18 @@ JSON spec:
   "cards": [ {"icon": "lucide-name", "ar": "", "en": "", "ar_detail": "", "en_detail": ""}, ... 4 items ],
   "banner_ar": "", "banner_ar_em": "", "banner_en": ""
 }
+Occasion layout (national days, Eid/Ramadan, awareness days, conferences): add "layout": "occasion"
+{
+  "layout": "occasion", "accent": "green" | "olive",
+  "kicker_ar": "مناسبة وطنية", "kicker_en": "National Occasion",
+  "date_ar": "22 فبراير", "date_en": "22 February",
+  "hero_icon": "lucide-name",
+  "title_ar": "", "title_ar_em": "", "title_en": "",
+  "message_ar": "سطران أو ثلاثة", "message_en": "One or two lines",
+  "pillars": [ {"icon": "", "ar": "", "en": ""}, ... 0 or 3 items ],
+  "banner_ar": "", "banner_ar_em": "", "banner_en": ""   (banner optional)
+}
+Never draw the Saudi flag, official event logos or emblems; use icons and colour only.
 The title shrinks automatically if the layout would overflow.
 """
 import json, pathlib, re, sys, html as h
@@ -45,8 +57,11 @@ def font_face(weight):
     return "\n".join(out)
 
 def render(spec, out_png):
+    layout = spec.get("layout", "cards")
+    accent = {"olive": ("#6E7A4C", "#E9EBDC", "#C9D3A6"),
+              "green": ("#1E6B47", "#DDEBE2", "#BFE0CB")}[spec.get("accent", "olive")]
     cards = ""
-    for i, c in enumerate(spec["cards"], 1):
+    for i, c in enumerate(spec.get("cards", []), 1):
         cards += f"""
     <div class="card">
       <div class="card-top"><div class="badge">{i}</div><div class="icon">{icon(c['icon'])}</div></div>
@@ -56,6 +71,34 @@ def render(spec, out_png):
       <div class="ar-detail">{e(c['ar_detail'])}</div>
       <div class="en-detail" dir="ltr">{e(c['en_detail'])}</div>
     </div>"""
+    banner = ""
+    if spec.get("banner_ar"):
+        banner = f"""<div class="banner">
+    <div class="ar">{e(spec['banner_ar'])} <em>{e(spec.get('banner_ar_em',''))}</em></div>
+    <div class="en" dir="ltr">{e(spec.get('banner_en',''))}</div>
+  </div>"""
+    kicker = f"""<div class="kicker">{e(spec['kicker_ar'])}<span>|</span><bdi>{e(spec['kicker_en'])}</bdi></div>"""
+    title = f"""<h1>{e(spec['title_ar'])} <em>{e(spec.get('title_ar_em',''))}</em></h1>
+  <div class="en-h1" dir="ltr">{e(spec['title_en'])}</div>"""
+    if layout == "occasion":
+        pillars = "".join(f"""<div class="pillar"><div class="p-icon">{icon(pl['icon'], 40, accent[0])}</div>
+      <div class="p-ar">{e(pl['ar'])}</div><div class="p-en" dir="ltr">{e(pl['en'])}</div></div>"""
+                          for pl in spec.get("pillars", []))
+        main = f"""<div class="main occ">
+  {kicker}
+  <div class="date-chip">{e(spec['date_ar'])}<span>·</span><bdi>{e(spec['date_en'])}</bdi></div>
+  <div class="hero"><div class="ring"><div class="disc">{icon(spec['hero_icon'], 96, accent[0], 1.6)}</div></div></div>
+  {title}
+  <div class="msg"><div class="ar">{e(spec['message_ar'])}</div><div class="en" dir="ltr">{e(spec['message_en'])}</div></div>
+  {f'<div class="pillars">{pillars}</div>' if pillars else ''}
+  {banner}
+  </div>"""
+    else:
+        main = f"""{kicker}
+  {title}
+  <div class="sub"><b>{e(spec['sub_ar_bold'])}</b> {e(spec['sub_ar'])} &nbsp;·&nbsp; <bdi>{e(spec['sub_en'])}</bdi></div>
+  <div class="grid">{cards}</div>
+  {banner}"""
     if HEADSHOT.exists():
         avatar = f'<img class="avatar" src="{HEADSHOT.as_uri()}">'
     else:
@@ -65,7 +108,7 @@ def render(spec, out_png):
 {font_face(700)}
 {font_face(800)}
 :root {{ --bg:#F6F1E6; --card:#FFFCF5; --line:#E5DCC8;
-  --olive:#6E7A4C; --olive-soft:#E9EBDC; --navy:#3E4C63; --muted:#6B7280; }}
+  --olive:{accent[0]}; --olive-soft:{accent[1]}; --navy:#3E4C63; --muted:#6B7280; --on-navy:{accent[2]}; }}
 * {{ box-sizing:border-box; margin:0; padding:0; }}
 body {{ width:1080px; height:1350px; background:var(--bg); overflow:hidden;
   font-family:'Baloo Bhaijaan 2'; font-weight:700; color:var(--navy);
@@ -93,8 +136,29 @@ h1 em {{ font-style:normal; color:var(--olive); }}
 .banner {{ margin-top:30px; background:var(--navy); border-radius:28px; color:#FFFCF5;
   padding:24px 30px 20px; text-align:center; }}
 .banner .ar {{ font-size:40px; font-weight:800; line-height:1.2; }}
-.banner .ar em {{ font-style:normal; color:#C9D3A6; }}
+.banner .ar em {{ font-style:normal; color:var(--on-navy); }}
 .banner .en {{ font-size:25px; opacity:.85; margin-top:4px; }}
+.main.occ {{ flex:1; min-height:0; overflow:hidden; display:flex; flex-direction:column;
+  align-items:center; justify-content:center; text-align:center; }}
+.date-chip {{ margin-top:14px; color:var(--navy); font-size:24px; border:2px solid var(--line);
+  border-radius:999px; padding:6px 24px 2px; background:var(--card); }}
+.date-chip span {{ margin:0 10px; color:var(--olive); }}
+.hero {{ margin-top:26px; }}
+.ring {{ width:212px; height:212px; border-radius:50%; border:3px dashed var(--olive); opacity:1;
+  display:flex; align-items:center; justify-content:center; }}
+.disc {{ width:178px; height:178px; border-radius:50%; background:var(--olive-soft);
+  display:flex; align-items:center; justify-content:center; }}
+.occ h1 {{ margin-top:22px; }}
+.msg {{ margin-top:22px; max-width:860px; }}
+.msg .ar {{ font-size:30px; line-height:1.45; color:var(--navy); }}
+.msg .en {{ font-size:23px; line-height:1.35; color:var(--muted); margin-top:8px; }}
+.pillars {{ display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-top:34px; width:100%; }}
+.pillar {{ background:var(--card); border:2px solid var(--line); border-radius:24px; padding:20px 16px 16px; }}
+.p-icon {{ width:64px; height:64px; margin:0 auto 10px; border-radius:18px; background:var(--olive-soft);
+  display:flex; align-items:center; justify-content:center; }}
+.p-ar {{ font-size:27px; font-weight:800; line-height:1.25; }}
+.p-en {{ font-size:19px; color:var(--olive); line-height:1.25; }}
+.occ .banner {{ width:100%; }}
 .footer {{ margin-top:auto; display:flex; align-items:center; gap:20px;
   border-top:2px solid var(--line); padding-top:24px; }}
 .avatar {{ width:86px; height:86px; border-radius:50%; object-fit:cover; border:3px solid var(--olive); }}
@@ -108,15 +172,7 @@ h1 em {{ font-style:normal; color:var(--olive); }}
 .social i {{ font-style:normal; width:34px; height:34px; border-radius:9px; background:var(--navy); color:#FFFCF5;
   display:flex; align-items:center; justify-content:center; font-size:19px; font-weight:800; padding-top:3px; }}
 </style></head><body>
-  <div class="kicker">{e(spec['kicker_ar'])}<span>|</span><bdi>{e(spec['kicker_en'])}</bdi></div>
-  <h1>{e(spec['title_ar'])} <em>{e(spec.get('title_ar_em',''))}</em></h1>
-  <div class="en-h1" dir="ltr">{e(spec['title_en'])}</div>
-  <div class="sub"><b>{e(spec['sub_ar_bold'])}</b> {e(spec['sub_ar'])} &nbsp;·&nbsp; <bdi>{e(spec['sub_en'])}</bdi></div>
-  <div class="grid">{cards}</div>
-  <div class="banner">
-    <div class="ar">{e(spec['banner_ar'])} <em>{e(spec.get('banner_ar_em',''))}</em></div>
-    <div class="en" dir="ltr">{e(spec['banner_en'])}</div>
-  </div>
+  {main}
   <div class="footer" id="footer">
     {avatar}
     <div class="who">
@@ -143,8 +199,9 @@ h1 em {{ font-style:normal; color:var(--olive); }}
         size = pg.evaluate("""() => {
           const h1 = document.querySelector('h1'), f = document.getElementById('footer');
           let s = 70;
-          const fits = () => { const r = f.getBoundingClientRect(); return r.bottom <= 1350 - 40 &&
-             document.querySelector('.banner').getBoundingClientRect().bottom + 20 <= r.top; };
+          const fits = () => { const r = f.getBoundingClientRect(), m = f.previousElementSibling;
+             return r.bottom <= 1350 - 40 && m.scrollHeight <= m.clientHeight + 1 &&
+                    (m.classList.contains('main') ? m.lastElementChild : m).getBoundingClientRect().bottom + 20 <= r.top; };
           while (!fits() && s > 46) { s -= 2; h1.style.fontSize = s + 'px'; }
           return fits() ? s : -s;
         }""")
