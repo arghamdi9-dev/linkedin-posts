@@ -1,0 +1,18 @@
+{
+  "kicker_ar": "إدارة المرافق", "kicker_en": "Facility Management",
+  "title_ar": "نظام الصيانة..", "title_ar_em": "لماذا يتعطل بعد سنته الأولى؟",
+  "title_en": "Why CMMS fails after year one",
+  "sub_ar_bold": "أربعة أسباب", "sub_ar": "تتكرر بعد انتهاء التطبيق", "sub_en": "4 recurring reasons",
+  "cards": [
+    {"icon": "database", "ar": "سجل أصول ناقص", "en": "Incomplete asset register",
+     "ar_detail": "بيانات ناقصة من يوم التشغيل", "en_detail": "Bad data from day one"},
+    {"icon": "clipboard-x", "ar": "أوامر عمل لا تُغلق", "en": "Work orders left open",
+     "ar_detail": "العمل تم، والنظام لا يعلم", "en_detail": "Work done, system never updated"},
+    {"icon": "user-x", "ar": "نظام بلا مالك", "en": "No system owner",
+     "ar_detail": "غادر المورّد، ولا أحد يتابع", "en_detail": "The vendor left, nobody owns it"},
+    {"icon": "file-chart-column", "ar": "تقارير بلا قرارات", "en": "Reports nobody acts on",
+     "ar_detail": "أرقام تُجمع ولا تُستخدم", "en_detail": "Data collected, never used"}
+  ],
+  "banner_ar": "المشكلة ليست في النظام..", "banner_ar_em": "بل في الانضباط",
+  "banner_en": "It's not the software. It's the discipline."
+}

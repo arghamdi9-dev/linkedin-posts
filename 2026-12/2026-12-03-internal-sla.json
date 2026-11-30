@@ -1,0 +1,18 @@
+{
+  "kicker_ar": "إدارة العمليات", "kicker_en": "Operations Management",
+  "title_ar": "اتفاقية مستوى خدمة..", "title_ar_em": "داخل شركتك",
+  "title_en": "An SLA inside your own company",
+  "sub_ar_bold": "أربعة بنود", "sub_ar": "تنهي الخلاف بين التشغيل وباقي الإدارات", "sub_en": "4 clauses that end the friction",
+  "cards": [
+    {"icon": "list-checks", "ar": "نطاق الخدمة", "en": "Scope of service",
+     "ar_detail": "ماذا نقدّم، وماذا لا نقدّم", "en_detail": "What we do, and what we don't"},
+    {"icon": "inbox", "ar": "قناة طلب واحدة", "en": "One request channel",
+     "ar_detail": "طلب مسجّل برقم، لا مكالمات جانبية", "en_detail": "A logged ticket, not a hallway call"},
+    {"icon": "timer", "ar": "أوقات الاستجابة", "en": "Response times",
+     "ar_detail": "حسب الأولوية: طارئ، عاجل، عادي", "en_detail": "By priority: emergency, urgent, routine"},
+    {"icon": "handshake", "ar": "التزامات الطرفين", "en": "Commitments on both sides",
+     "ar_detail": "إتاحة الموقع، واعتماد سريع، وتقييم", "en_detail": "Site access, quick approvals, feedback"}
+  ],
+  "banner_ar": "التوقعات المكتوبة..", "banner_ar_em": "تنهي الخلافات",
+  "banner_en": "Written expectations end arguments."
+}
