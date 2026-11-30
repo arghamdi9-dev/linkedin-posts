@@ -125,7 +125,7 @@ h1 em {{ font-style:normal; color:var(--olive); }}
       <div class="role">مدير العمليات &nbsp;|&nbsp; <bdi>Operations Manager</bdi></div>
     </div>
     <div class="social">
-      <div><i>in</i>in/abdulrahman-alghamdi-9b4031187</div>
+      <div><i>in</i>in/abdulrahman-m-alghamdi</div>
       <div><i>X</i>@ABDURAHMANALG10</div>
     </div>
   </div>
