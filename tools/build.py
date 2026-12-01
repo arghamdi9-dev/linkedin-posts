@@ -182,7 +182,7 @@ h1 em {{ font-style:normal; color:var(--olive); }}
     </div>
     <div class="social">
       <div><i>in</i>in/abdulrahman-m-alghamdi</div>
-      <div><i>X</i>@ABDURAHMANALG10</div>
+      <div><i>X</i>@A_MAlghamdi</div>
     </div>
   </div>
 </body></html>"""
