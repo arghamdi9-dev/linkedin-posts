@@ -1,8 +1,9 @@
 # Occasions calendar — Saudi national days, religious occasions, awareness days, events
 
-Posts use the "occasion" layout in tools/build.py (see its docstring). One occasion post on the day itself.
-Time: 09:00 Riyadh; if a series post is already at 09:00 that day, post the occasion at 13:00.
-During Ramadan prefer 21:30 (after iftar/taraweeh).
+ONE post per day in total (since 2026-12-03). On an occasion day, the occasion post IS that day's post.
+Its time follows the daily rotation (see content/cadence.md).
+Saudi national days, Ramadan/Eid and major events always get an image (occasion layout), even on a
+text-only day; awareness days follow the day's format (image day -> occasion layout; text day -> text only).
 Accent: "green" for Saudi national days and Eid/Ramadan; "olive" for everything else.
 NEVER draw the Saudi flag, the national emblem, or official event logos/identities. Icons and colour only.
 Do not number national days ("the 97th…") unless the number is confirmed by an official source that year.
