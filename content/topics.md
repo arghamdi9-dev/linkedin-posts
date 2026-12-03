@@ -15,7 +15,6 @@ Move a topic to published.md once it is published. Add new topics freely; keep t
 - Warranty tracking: money left on the table
 
 ## Operations management
-- Shift handover: what must be written down
 - Priority matrix for requests (emergency / urgent / routine / planned)
 - Root cause analysis: the 5 Whys
 - Pareto in complaints: a few causes drive most of them
