@@ -11,3 +11,7 @@
 | 2026-12-03 16:30 (scheduled) | Occasion: International Day of Persons with Disabilities (accessibility) | Occasion | 2026-12/2026-12-03-idpd-accessibility-v2.png |
 | 2026-12-05 09:00 (scheduled) | Occasion: International Volunteer Day | Occasion | 2026-12/2026-12-05-volunteer-day-v2.png |
 | 2026-12-04 21:00 (scheduled) | Shift handover: what must be written down | Ops (text only) | — |
+| 2026-12-16 16:30 (scheduled) | Pareto in complaints | Ops (text only) | — |
+| 2026-12-17 21:00 (scheduled) | Handover from the contractor: what to demand before signing | FM | 2026-12/2026-12-17-contractor-handover.png |
+| 2026-12-18 09:00 (scheduled) | Occasion: World Arabic Language Day | Occasion (text only) | — |
+| 2026-12-19 16:30 (scheduled) | Priority matrix for requests | Ops | 2026-12/2026-12-19-priority-matrix.png |
