@@ -1,0 +1,18 @@
+{
+  "kicker_ar": "إدارة العمليات", "kicker_en": "Operations Management",
+  "title_ar": "ليست كل البلاغات..", "title_ar_em": "عاجلة",
+  "title_en": "Not every request is urgent",
+  "sub_ar_bold": "أربع درجات", "sub_ar": "لترتيب البلاغات", "sub_en": "A simple priority matrix",
+  "cards": [
+    {"icon": "siren", "ar": "طارئ", "en": "Emergency",
+     "ar_detail": "خطر على السلامة أو توقف كامل: فورًا", "en_detail": "Safety risk or full stoppage: now"},
+    {"icon": "clock-alert", "ar": "عاجل", "en": "Urgent",
+     "ar_detail": "يؤثر على الخدمة: في نفس اليوم", "en_detail": "Affects service: same day"},
+    {"icon": "clipboard-list", "ar": "عادي", "en": "Routine",
+     "ar_detail": "لا يوقف العمل: في المدة المتفق عليها", "en_detail": "No disruption: within the agreed time"},
+    {"icon": "calendar-range", "ar": "مخطط", "en": "Planned",
+     "ar_detail": "يُجدول مع الصيانة الدورية", "en_detail": "Scheduled with preventive work"}
+  ],
+  "banner_ar": "حدّد الأولوية..", "banner_ar_em": "قبل أن تحدّدها الضوضاء",
+  "banner_en": "Set priorities before the noise does."
+}

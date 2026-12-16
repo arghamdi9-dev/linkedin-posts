@@ -1,0 +1,18 @@
+{
+  "kicker_ar": "إدارة المرافق", "kicker_en": "Facility Management",
+  "title_ar": "قبل أن توقّع الاستلام..", "title_ar_em": "اطلب هذه الأربعة",
+  "title_en": "Before you sign the handover",
+  "sub_ar_bold": "أربعة بنود", "sub_ar": "تحمي التشغيل في سنته الأولى", "sub_en": "4 things to demand from the contractor",
+  "cards": [
+    {"icon": "drafting-compass", "ar": "المخططات كما نُفذت", "en": "As-built drawings",
+     "ar_detail": "ما بُني فعلًا، لا ما صُمّم", "en_detail": "What was built, not what was designed"},
+    {"icon": "book-open", "ar": "أدلة التشغيل والصيانة", "en": "O&M manuals",
+     "ar_detail": "لكل نظام ومعدة رئيسية", "en_detail": "For every system and major asset"},
+    {"icon": "shield-check", "ar": "الضمانات والموردون", "en": "Warranties & suppliers",
+     "ar_detail": "تواريخ البدء والانتهاء وجهات الاتصال", "en_detail": "Start and end dates, and contacts"},
+    {"icon": "graduation-cap", "ar": "تدريب فريق التشغيل", "en": "Operator training",
+     "ar_detail": "قبل الاستلام، وبحضور المورّد", "en_detail": "Before handover, with the supplier"}
+  ],
+  "banner_ar": "وقّع الاستلام..", "banner_ar_em": "بعد أن تستلم المعرفة",
+  "banner_en": "Sign only after you receive the knowledge."
+}
