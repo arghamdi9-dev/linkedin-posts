@@ -39,3 +39,7 @@ Keep this list ~6 months ahead: when fewer than 3 months remain, research and ad
 | 2027-11-11 | World Quality Day | Ops | olive | 2nd Thursday of November — verify |
 | 2027-11-19 | World Toilet Day (public facilities angle) | Awareness/FM | olive | Fixed UN date |
 | TBD 2027 | SFMA EXPO (Saudi FM Association conference) | Event/FM | olive | 2026 edition was 20–22 Sep; 2027 date not yet found |
+
+## Weeks checked
+- 2026-12-20..26 (10–16 Rajab 1448): no Saudi national/religious occasion and no professional event in Saudi found.
+  International Human Solidarity Day (20 Dec, UN) skipped: weak FM/ops angle and awareness posts underperform.

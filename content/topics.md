@@ -9,24 +9,17 @@ Move a topic to published.md once it is published. Add new topics freely; keep t
 - PPM compliance: the one maintenance KPI to watch
 - Critical spares: what must always be on the shelf
 - Hard services vs. soft services: when to split the contracts
-- Total cost of ownership, not purchase price
-- Energy quick wins in buildings (HVAC schedules, lighting, leaks)
-- Warranty tracking: money left on the table
 
 ## Operations management
 - Root cause analysis: the 5 Whys
 - Why written SOPs matter
-- The 10-minute daily ops huddle
 - Management by walking around (site walks)
 - Contractor KPIs belong in the contract, not after it
-- Leading vs. lagging KPIs
 - Outsource or in-house: when each one fits
 
 ## General operational know-how
-- MTBF and MTTR in plain language
 - The 7 wastes of Lean in daily operations
 - Business continuity: drills before the crisis
-- Checklists: why experts still use them
 
 ## Added 2026-12-16
 - Preventive vs. corrective maintenance ratio: what it tells you
@@ -35,3 +28,10 @@ Move a topic to published.md once it is published. Add new topics freely; keep t
 - Permit to work: why it exists
 - Night-shift operations: what changes after closing time
 - Asset tagging: you can't maintain what you can't find
+
+## Added 2026-12-19
+- Space utilisation: how the space is really used (FM)
+- Fire and life-safety systems: the inspections that must never slip (FM)
+- One front door for service requests (Ops)
+- Planning capacity for peak seasons (Ops)
+- 5S and visual management on site (General)
