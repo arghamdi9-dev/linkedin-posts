@@ -1,0 +1,18 @@
+{
+  "kicker_ar": "إدارة العمليات", "kicker_en": "Operations Management",
+  "title_ar": "لا تكتفِ بمؤشرات", "title_ar_em": "النتيجة",
+  "title_en": "Leading vs. lagging KPIs",
+  "sub_ar_bold": "مؤشران", "sub_ar": "لكل هدف تشغيلي", "sub_en": "Pair every result with its driver",
+  "cards": [
+    {"icon": "history", "ar": "المؤشر المتأخر", "en": "Lagging KPI",
+     "ar_detail": "يقيس ما حدث: أعطال، شكاوى، تكلفة", "en_detail": "Measures what already happened"},
+    {"icon": "telescope", "ar": "المؤشر المتقدم", "en": "Leading KPI",
+     "ar_detail": "يقيس ما يمنع المشكلة قبل وقوعها", "en_detail": "Measures what prevents the problem"},
+    {"icon": "calendar-check", "ar": "الأعطال الطارئة", "en": "Breakdowns",
+     "ar_detail": "يقابلها: الصيانة الوقائية في موعدها", "en_detail": "Pair with: preventive work done on time"},
+    {"icon": "clipboard-check", "ar": "الشكاوى", "en": "Complaints",
+     "ar_detail": "يقابلها: الجولات والتفتيشات المنجزة", "en_detail": "Pair with: inspections completed"}
+  ],
+  "banner_ar": "المتأخر يخبرك بالنتيجة..", "banner_ar_em": "والمتقدم يمنحك وقتًا لتغييرها",
+  "banner_en": "Lagging tells you the score. Leading gives you time to change it."
+}

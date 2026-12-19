@@ -1,0 +1,18 @@
+{
+  "kicker_ar": "إدارة المرافق", "kicker_en": "Facility Management",
+  "title_ar": "توفير الطاقة..", "title_ar_em": "يبدأ بلا ميزانية",
+  "title_en": "Energy quick wins in buildings",
+  "sub_ar_bold": "أربعة إجراءات", "sub_ar": "قبل أي مشروع ترشيد كبير", "sub_en": "4 quick wins before any retrofit",
+  "cards": [
+    {"icon": "air-vent", "ar": "جداول التكييف", "en": "HVAC schedules",
+     "ar_detail": "حسب ساعات الإشغال الفعلية", "en_detail": "Match real occupancy hours"},
+    {"icon": "thermometer", "ar": "درجات الضبط", "en": "Setpoints",
+     "ar_detail": "راجعها وامنع التعديل العشوائي", "en_detail": "Review them; stop random changes"},
+    {"icon": "lightbulb", "ar": "الإضاءة", "en": "Lighting",
+     "ar_detail": "مؤقتات وحساسات في الممرات والمواقف", "en_detail": "Timers and sensors in low-use areas"},
+    {"icon": "droplets", "ar": "التسربات", "en": "Leaks",
+     "ar_detail": "ماء وهواء مكيّف يُهدران بصمت", "en_detail": "Water and cooled air lost quietly"}
+  ],
+  "banner_ar": "حسّن التشغيل..", "banner_ar_em": "قبل أن تستبدل المعدات",
+  "banner_en": "Fix how you run it before you replace it."
+}

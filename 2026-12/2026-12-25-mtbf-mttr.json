@@ -1,0 +1,18 @@
+{
+  "kicker_ar": "معرفة تشغيلية", "kicker_en": "Operational Know-how",
+  "title_ar": "متى يتعطل؟", "title_ar_em": "وكم يتوقف؟",
+  "title_en": "MTBF & MTTR in plain language",
+  "sub_ar_bold": "مؤشران", "sub_ar": "لفهم موثوقية أي أصل", "sub_en": "Two numbers for asset reliability",
+  "cards": [
+    {"icon": "activity", "ar": "متوسط ما بين الأعطال", "en": "MTBF",
+     "ar_detail": "كم يعمل الأصل قبل أن يتعطل؟", "en_detail": "How long it runs before it fails"},
+    {"icon": "timer", "ar": "متوسط وقت الإصلاح", "en": "MTTR",
+     "ar_detail": "كم يستغرق ليعود إلى الخدمة؟", "en_detail": "How long it takes to bring it back"},
+    {"icon": "trending-up", "ar": "ارفع الأول", "en": "Raise MTBF",
+     "ar_detail": "صيانة في موعدها وعلاج السبب الجذري", "en_detail": "On-time PM and root-cause fixes"},
+    {"icon": "wrench", "ar": "اخفض الثاني", "en": "Cut MTTR",
+     "ar_detail": "قطع حرجة جاهزة وخطوات إصلاح مكتوبة", "en_detail": "Critical spares on hand, written repair steps"}
+  ],
+  "banner_ar": "الأصل الجيد يتعطل نادرًا..", "banner_ar_em": "والفريق الجيد يعيده بسرعة",
+  "banner_en": "Good assets fail rarely. Good teams restore them fast."
+}
