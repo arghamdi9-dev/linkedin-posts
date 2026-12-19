@@ -1,0 +1,6 @@
+# Build setup created in tools/ each session (see tools/build.py header)
+tools/node_modules/
+tools/package.json
+tools/package-lock.json
+tools/headshot.jpg
+*.html
