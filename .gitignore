@@ -4,3 +4,4 @@ tools/package.json
 tools/package-lock.json
 tools/headshot.jpg
 *.html
+__pycache__/
