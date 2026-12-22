@@ -21,3 +21,6 @@
 
 Pulled to Publora drafts on 2026-12-22 (pace changed to 3 posts/week): warranty tracking (12-22),
 checklists (12-24), MTBF/MTTR image (12-25), total cost of ownership (12-26). Topics returned to topics.md.
+
+Designs: every image post up to and including 2026-12-23 used the cards layout (occasions: occasion layout).
+From 2026-12-27 add the layout name to each row.
