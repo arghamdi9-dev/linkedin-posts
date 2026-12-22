@@ -1,0 +1,21 @@
+{
+  "layout": "kpi",
+  "kicker_ar": "إدارة المرافق", "kicker_en": "Facility Management",
+  "title_ar": "الالتزام بالصيانة", "title_ar_em": "الوقائية",
+  "title_en": "PPM compliance: the KPI to watch",
+  "sub_ar_bold": "مؤشر واحد", "sub_ar": "يكشف هل الخطة تُنفذ فعلًا", "sub_en": "Is the PM plan really happening?",
+  "gauge": {"value": 75, "text": "75%", "sub_ar": "9 من 12 أمر عمل", "sub_en": "9 of 12 work orders",
+            "caption_ar": "مثال توضيحي", "caption_en": "Illustrative example"},
+  "formula": {"title_ar": "طريقة الحساب",
+              "top_ar": "أوامر الوقائية المنجزة في موعدها",
+              "bottom_ar": "أوامر الوقائية المجدولة",
+              "times": "× 100",
+              "en": "On-time PM orders ÷ scheduled PM orders × 100"},
+  "tips": [
+    {"icon": "calendar-clock", "ar": "عرّف «في موعدها»", "en": "Define 'on time' upfront"},
+    {"icon": "eye", "ar": "لا تحذف المتأخر", "en": "Never drop late orders"},
+    {"icon": "layers", "ar": "افصل الأصول الحرجة", "en": "Track critical assets apart"}
+  ],
+  "banner_ar": "العبرة ليست بما خطّطت..", "banner_ar_em": "بل بما نفّذت في وقته",
+  "banner_en": "What counts is what you did on time."
+}

@@ -1,0 +1,17 @@
+{
+  "layout": "steps",
+  "kicker_ar": "إدارة العمليات", "kicker_en": "Operations Management",
+  "title_ar": "اسأل «لماذا؟»", "title_ar_em": "خمس مرات",
+  "title_en": "Root cause analysis: the 5 Whys",
+  "sub_ar_bold": "مثال:", "sub_ar": "تسرّب ماء يتكرر في ممر", "sub_en": "A recurring leak, traced to its root",
+  "steps": [
+    {"icon": "triangle-alert", "tag_ar": "المشكلة", "ar": "تسرّب ماء في الممر للمرة الثالثة", "en": "Water leak in the corridor, third time"},
+    {"tag_ar": "لماذا؟", "ar": "تصريف وحدة التكييف مسدود", "en": "The AC unit's drain is blocked"},
+    {"tag_ar": "لماذا؟", "ar": "أوساخ متراكمة في صينية التصريف", "en": "Dirt has built up in the drain pan"},
+    {"tag_ar": "لماذا؟", "ar": "تنظيف الصينية ليس ضمن الصيانة الوقائية", "en": "Pan cleaning isn't in the PM tasks"},
+    {"tag_ar": "لماذا؟", "ar": "قائمة المهام نُسخت من نموذج المورد", "en": "The task list was copied from a supplier template"},
+    {"tag_ar": "لماذا؟", "ar": "لا أحد مسؤول عن مراجعة قوائم المهام", "en": "Nobody owns reviewing the task lists"}
+  ],
+  "banner_ar": "الحل ليس تنظيف الصينية..", "banner_ar_em": "بل مالك للمراجعة",
+  "banner_en": "The fix isn't cleaning the pan. It's an owner for the task list."
+}

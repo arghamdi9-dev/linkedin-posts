@@ -1,0 +1,26 @@
+{
+  "layout": "compare",
+  "kicker_ar": "إدارة المرافق", "kicker_en": "Facility Management",
+  "title_ar": "عقد النظافة:", "title_ar_em": "ساعات أم نتيجة؟",
+  "title_en": "Input-based vs. output-based specs",
+  "cols": [
+    {"ar": "مواصفات المدخلات", "en": "Input-based", "icon": "users"},
+    {"ar": "مواصفات المخرجات", "en": "Output-based", "icon": "badge-check"}
+  ],
+  "rows": [
+    {"label_ar": "ماذا تحدد؟", "label_en": "What you specify",
+     "a_ar": "عدد العمال وساعات العمل", "a_en": "Headcount and hours",
+     "b_ar": "مستوى النظافة لكل منطقة", "b_en": "The standard for each area"},
+    {"label_ar": "كيف تقيس؟", "label_en": "How you measure",
+     "a_ar": "الحضور والانصراف", "a_en": "Attendance",
+     "b_ar": "تفتيش النتيجة بقائمة معتمدة", "b_en": "Inspecting results against a checklist"},
+    {"label_ar": "من يتحمل المخاطرة؟", "label_en": "Who carries the risk",
+     "a_ar": "أنت، إن لم تكفِ الساعات", "a_en": "You, if the hours fall short",
+     "b_ar": "المقاول، فهو ملتزم بالنتيجة", "b_en": "The contractor, who owns the result"},
+    {"label_ar": "ماذا يحتاج منك؟", "label_en": "What it needs from you",
+     "a_ar": "إشراف يومي على العمالة", "a_en": "Daily supervision of staff",
+     "b_ar": "معايير واضحة وتفتيش منتظم", "b_en": "Clear standards and regular audits"}
+  ],
+  "banner_ar": "اشترِ النتيجة..", "banner_ar_em": "وافحصها بانتظام",
+  "banner_en": "Buy the outcome, then inspect it regularly."
+}

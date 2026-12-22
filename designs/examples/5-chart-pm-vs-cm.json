@@ -1,0 +1,22 @@
+{
+  "layout": "chart",
+  "kicker_ar": "معرفة تشغيلية", "kicker_en": "Operational Know-how",
+  "title_ar": "الوقائي والتصحيحي:", "title_ar_em": "راقب الاتجاه",
+  "title_en": "Preventive vs. corrective: watch the trend",
+  "chart": {
+    "categories": ["شهر 1", "شهر 2", "شهر 3", "شهر 4", "شهر 5", "شهر 6"],
+    "unit": "%", "max": 100,
+    "series": [
+      {"ar": "وقائية", "en": "Preventive", "values": [70, 66, 61, 55, 48, 42]},
+      {"ar": "تصحيحية", "en": "Corrective", "values": [30, 34, 39, 45, 52, 58]}
+    ],
+    "caption_ar": "بيانات توضيحية", "caption_en": "Illustrative data"
+  },
+  "insights": [
+    {"icon": "trending-up", "ar": "تصحيحي يكبر = إنذار", "en": "Rising corrective is a warning"},
+    {"icon": "search-check", "ar": "راجع جودة المهام", "en": "Check PM task quality"},
+    {"icon": "calendar-range", "ar": "تابع النسبة شهريًا", "en": "Review the split monthly"}
+  ],
+  "banner_ar": "اتجاه النسبة..", "banner_ar_em": "أهم من رقمها",
+  "banner_en": "The trend matters more than the number."
+}
