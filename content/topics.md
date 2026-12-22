@@ -35,3 +35,16 @@ Move a topic to published.md once it is published. Add new topics freely; keep t
 - One front door for service requests (Ops)
 - Planning capacity for peak seasons (Ops)
 - 5S and visual management on site (General)
+
+## Returned 2026-12-22 (pulled to drafts when the pace changed)
+- Warranty tracking: money left on the table (FM)
+- Total cost of ownership, not purchase price (FM)
+- MTBF and MTTR in plain language (General) — cards image ready: 2026-12/2026-12-25-mtbf-mttr.png
+- Checklists: why experts still use them (General)
+
+## Indicator ideas (kpi / chart layouts, illustrative numbers only)
+- MTTR coming down month by month (chart)
+- Contractor scorecard: green / amber / red against agreed targets (kpi or compare)
+- Complaints by cause, Pareto style (chart)
+- Work-order backlog in weeks (kpi)
+- First-time fix rate (kpi)

@@ -15,10 +15,9 @@
 | 2026-12-17 21:00 (published) | Handover from the contractor: what to demand before signing | FM | 2026-12/2026-12-17-contractor-handover.png |
 | 2026-12-18 09:00 (published) | Occasion: World Arabic Language Day | Occasion (text only) | — |
 | 2026-12-19 16:30 (published) | Priority matrix for requests | Ops | 2026-12/2026-12-19-priority-matrix.png |
-| 2026-12-20 21:00 (scheduled) | The 10-minute daily ops huddle | Ops (text only) | — |
-| 2026-12-21 09:00 (scheduled) | Energy quick wins in buildings | FM | 2026-12/2026-12-21-energy-quick-wins.png |
-| 2026-12-22 16:30 (scheduled) | Warranty tracking: money left on the table | FM (text only) | — |
-| 2026-12-23 21:00 (scheduled) | Leading vs. lagging KPIs | Ops | 2026-12/2026-12-23-leading-lagging-kpis.png |
-| 2026-12-24 09:00 (scheduled) | Checklists: why experts still use them | General (text only) | — |
-| 2026-12-25 16:30 (scheduled) | MTBF and MTTR in plain language | General | 2026-12/2026-12-25-mtbf-mttr.png |
-| 2026-12-26 21:00 (scheduled) | Total cost of ownership, not purchase price | FM (text only) | — |
+| 2026-12-20 21:00 (published) | The 10-minute daily ops huddle | Ops (text only) | — |
+| 2026-12-21 09:00 (published) | Energy quick wins in buildings | FM | 2026-12/2026-12-21-energy-quick-wins.png |
+| 2026-12-23 20:43 (scheduled) | Leading vs. lagging KPIs | Ops | 2026-12/2026-12-23-leading-lagging-kpis.png |
+
+Pulled to Publora drafts on 2026-12-22 (pace changed to 3 posts/week): warranty tracking (12-22),
+checklists (12-24), MTBF/MTTR image (12-25), total cost of ownership (12-26). Topics returned to topics.md.
