@@ -1,0 +1,16 @@
+{
+  "layout": "steps",
+  "kicker_ar": "معرفة تشغيلية", "kicker_en": "Operational Know-how",
+  "title_ar": "جرّب الخطة", "title_ar_em": "قبل الأزمة",
+  "title_en": "Business continuity: drill before the crisis",
+  "sub_ar_bold": "خمس خطوات", "sub_ar": "لتمرين استمرارية الأعمال", "sub_en": "Five steps for a continuity drill",
+  "steps": [
+    {"tag_ar": "السيناريو", "ar": "اختر حدثًا واقعيًا: انقطاع كهرباء أو مياه أو نظام", "en": "Pick a real case: power, water or system outage"},
+    {"tag_ar": "الأدوار", "ar": "حدّد من يقرّر ومن يبلّغ ومن ينفّذ", "en": "Set who decides, who informs, who acts"},
+    {"tag_ar": "التنفيذ", "ar": "ابدأ بتمرين على الطاولة ثم تمرين في الموقع", "en": "Start at the table, then drill on site"},
+    {"tag_ar": "الرصد", "ar": "سجّل زمن الاستجابة وكل فجوة ظهرت", "en": "Log response times and every gap"},
+    {"tag_ar": "التحديث", "ar": "عدّل الخطة ودرّب الفريق على النسخة الجديدة", "en": "Fix the plan and retrain the team on it"}
+  ],
+  "banner_ar": "الخطة التي لم تُجرَّب..", "banner_ar_em": "مجرد ورقة",
+  "banner_en": "An untested plan is just paper."
+}

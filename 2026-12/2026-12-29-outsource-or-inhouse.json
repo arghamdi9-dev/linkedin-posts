@@ -1,0 +1,57 @@
+{
+  "layout": "compare",
+  "kicker_ar": "إدارة العمليات",
+  "kicker_en": "Operations Management",
+  "title_ar": "فريق داخلي",
+  "title_ar_em": "أم تعهيد؟",
+  "title_en": "In-house or outsourced: when each fits",
+  "cols": [
+    {
+      "ar": "فريق داخلي",
+      "en": "In-house",
+      "icon": "users"
+    },
+    {
+      "ar": "التعهيد لمقاول",
+      "en": "Outsourced",
+      "icon": "handshake"
+    }
+  ],
+  "rows": [
+    {
+      "label_ar": "متى يناسب؟",
+      "label_en": "When it fits",
+      "a_ar": "خدمة أساسية أمام العميل",
+      "a_en": "Core, customer-facing service",
+      "b_ar": "خدمة متخصصة أو موسمية",
+      "b_en": "Specialist or seasonal service"
+    },
+    {
+      "label_ar": "كيف تتحكم؟",
+      "label_en": "How you control it",
+      "a_ar": "مباشر: الأولويات بيدك",
+      "a_en": "Directly: you set the priorities",
+      "b_ar": "عبر العقد ومؤشراته",
+      "b_en": "Through the contract and its KPIs"
+    },
+    {
+      "label_ar": "أين تبقى الخبرة؟",
+      "label_en": "Where know-how stays",
+      "a_ar": "داخل المنشأة وتتراكم",
+      "a_en": "Inside, and it builds up",
+      "b_ar": "عند المقاول وتذهب معه",
+      "b_en": "With the contractor, and leaves with it"
+    },
+    {
+      "label_ar": "ما الخطر الأكبر؟",
+      "label_en": "The main risk",
+      "a_ar": "تكلفة ثابتة يصعب تقليصها",
+      "a_en": "Fixed cost that is hard to cut",
+      "b_ar": "عقد ضعيف يعني أداء ضعيفًا",
+      "b_en": "A weak contract means weak service"
+    }
+  ],
+  "banner_ar": "قرّر خدمةً خدمة..",
+  "banner_ar_em": "لا بقرار واحد للجميع",
+  "banner_en": "Decide service by service, not one rule for all."
+}
