@@ -6,24 +6,21 @@ Move a topic to published.md once it is published. Add new topics freely; keep t
 
 ## Facility management
 - The cost of the operations manager's absence from design decisions
-- PPM compliance: the one maintenance KPI to watch
 - Critical spares: what must always be on the shelf
 - Hard services vs. soft services: when to split the contracts
 
 ## Operations management
-- Root cause analysis: the 5 Whys
+- Root cause analysis: the 5 Whys — steps image ready: designs/examples/2-steps-5-whys.png
 - Why written SOPs matter
 - Management by walking around (site walks)
 - Contractor KPIs belong in the contract, not after it
-- Outsource or in-house: when each one fits
 
 ## General operational know-how
 - The 7 wastes of Lean in daily operations
-- Business continuity: drills before the crisis
 
 ## Added 2026-12-16
-- Preventive vs. corrective maintenance ratio: what it tells you
-- Cleaning contracts: output-based vs. input-based specifications
+- Preventive vs. corrective maintenance ratio: what it tells you — chart image ready: designs/examples/5-chart-pm-vs-cm.png
+- Cleaning contracts: output-based vs. input-based specifications — compare image ready: designs/examples/3-compare-cleaning-specs.png
 - Visitor experience in public markets: the operator's view
 - Permit to work: why it exists
 - Night-shift operations: what changes after closing time

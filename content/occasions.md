@@ -1,7 +1,7 @@
 # Occasions calendar — Saudi national days, religious occasions, awareness days, events
 
-ONE post per day in total (since 2026-12-03). On an occasion day, the occasion post IS that day's post.
-Its time follows the daily rotation (see content/cadence.md).
+THREE posts per week (since 2026-12-22, see content/cadence.md). An occasion post goes out ON its day and
+replaces one of the week's three; its time follows the cadence windows.
 Saudi national days, Ramadan/Eid and major events always get an image (occasion layout), even on a
 text-only day; awareness days follow the day's format (image day -> occasion layout; text day -> text only).
 Accent: "green" for Saudi national days and Eid/Ramadan; "olive" for everything else.
@@ -32,6 +32,7 @@ Keep this list ~6 months ahead: when fewer than 3 months remain, research and ad
 | 2027-05-12 | World FM Day | FM | olive | 2nd Wednesday of May — verify with Global FM / IFMA |
 | 2027-05-16 | Eid al-Adha 1448 | Religious | green | Expected (astronomical); Arafah 15 May; confirm |
 | 2027-05-24..27 | Big 5 Construct Saudi (May edition), Riyadh Front | Event | olive | big5constructsaudi.com |
+| 2027-06-08..10 | Smart Cities Saudi Expo 2027, Riyadh Front (optional) | Event | olive | eyeofriyadh listing (checked 2026-12-26) — verify |
 | 2027-06-05 | World Environment Day | Awareness | olive | Fixed UN date |
 | 2027-09-19..22 | FM & Clean Saudi Arabia + Big 5 Construct Saudi (Sep edition), Riyadh Front | Event/FM | olive | big5constructsaudi.com |
 | 2027-09-23 | Saudi National Day (اليوم الوطني) | National | green | Fixed (23 Sep); check that year's official slogan/hashtag |
@@ -43,3 +44,7 @@ Keep this list ~6 months ahead: when fewer than 3 months remain, research and ad
 ## Weeks checked
 - 2026-12-20..26 (10–16 Rajab 1448): no Saudi national/religious occasion and no professional event in Saudi found.
   International Human Solidarity Day (20 Dec, UN) skipped: weak FM/ops angle and awareness posts underperform.
+- 2026-12-27..2027-01-02 (17–23 Rajab 1448, Umm al-Qura): no Saudi national/religious occasion; no professional event in
+  Saudi found in the window (Saudi Smart Grid Conference ended 16 Dec; first January listing on eyeofriyadh starts 4 Jan).
+  Dakar Rally 2027 is NOT in Saudi (moved to Portugal/Morocco, Oct 2026 reports). 1 Jan is not a Saudi occasion.
+  International Day of Epidemic Preparedness (27 Dec, UN) skipped: weak FM/ops angle.
